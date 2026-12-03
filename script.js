@@ -1,5 +1,5 @@
 const token=localStorage.getItem("token");
-const API_URL = "http://task-management-api-2026.onrender.com/api/auth";
+const API_URL = "https://task-management-api-2026.onrender.com/api/tasks";
 
 const taskForm = document.getElementById("task-form");
 const taskTitle = document.getElementById("task-title");
