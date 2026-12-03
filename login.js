@@ -2,7 +2,7 @@ const loginForm = document.getElementById("login-form");
 const registerBtn = document.getElementById("register-btn");
 const message = document.getElementById("message");
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "http://task-management-api-2026.onrender.com/api/auth";
 
 // LOGIN
 loginForm.addEventListener("submit", async (e) => {
