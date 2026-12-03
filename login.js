@@ -30,7 +30,7 @@ loginForm.addEventListener("submit", async (e) => {
         localStorage.setItem("token", data.token);
         message.textContent = "Login successful!";
 
-        window.location.href = "index.html";
+        window.location.href = "tasks.html";
 
     } catch (error) {
         message.textContent = "Login failed. Check backend server.";
